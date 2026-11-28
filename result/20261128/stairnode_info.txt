@@ -1,9 +1,9 @@
 # StairNode 文章和订阅链接
-# 更新时间: 2026-11-28 01:09:28
+# 更新时间: 2026-11-28 23:58:00
 ------------------------------------------------------------
 
 ## 文章链接
-https://www.stairnode.com/daily/2026-11-27/
+https://www.stairnode.com/daily/2026-11-28/
 
 ## 订阅链接
-https://nodesub.stairnode.com/2026/11/stair-20261127.txt
+https://nodesub.stairnode.com/2026/11/stair-20261128.txt
